@@ -1,0 +1,8 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "sample response - run fetch_posts.py to refresh",
+    "body": "This is starter sample data. The Python script fetches a fresh response from JSONPlaceholder."
+  }
+]
